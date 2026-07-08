@@ -3,11 +3,12 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "raylib_game_jame"
+name = "raylib_game_jam"
 version = "0.0.1"
 description = "A Raylib tower defence game based on the themes Hex + Merge"
 dependencies = [
-    "pygame",
+    "raylib",
+    "numpy",
 ]
 
 [tool.black]
