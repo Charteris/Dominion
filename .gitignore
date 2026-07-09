@@ -1,4 +1,3 @@
-__pycache__/**
-*.pyc
-
+**/__throwaway__/**
+**/__pycache__/**
 *.pdn
