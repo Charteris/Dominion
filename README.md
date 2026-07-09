@@ -14,6 +14,9 @@ Hexagonal particles are used for magical effects.
 
 ### Enemies
 
+- [ ] **Slime**: Default speed, default health
+  - [X] Resources
+  - [ ] Mechanics
 - [ ] **Goblin**: Default speed, default health
   - [X] Resources
   - [ ] Mechanics
@@ -27,6 +30,8 @@ Hexagonal particles are used for magical effects.
   - [ ] Resources
   - [ ] Mechanics
 
+- [ ] Slime merge mechanic
+
 ### Totems
 
 #### Fundamental totems
@@ -37,7 +42,7 @@ Hexagonal particles are used for magical effects.
 - [ ] **Ice (Eagle)** :: Icy Wind
   - [X] Resources
   - [ ] Mechanics
-- [ ] **Earth (Bear)** :: Golemites
+- [ ] **Earth (Gorilla)** :: Golemites
   - [X] Resources
   - [ ] Mechanics
 - [ ] **Lightning (Owl)** :: Chain Lightning
@@ -115,8 +120,14 @@ Hexagonal particles are used for magical effects.
 
 ## Screenshots
 
-![Conceptual Draft](res/screenshots/conceptual_draft.png)
+- Conceptual Draft
 
+  ![Conceptual Draft](res/screenshots/conceptual_draft.png)
+  
+- Concept Evolution (Day 2)
+
+  ![Concept Evolution (Day 2)](res/screenshots/concept_evolution_day_2.png)
+  
 ## Developers
 
 - Lachlan Charteris - Programmer, Artist, Music, and Design

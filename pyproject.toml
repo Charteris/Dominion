@@ -9,6 +9,7 @@ description = "A Raylib tower defence game based on the themes Hex + Merge"
 dependencies = [
     "raylib",
     "numpy",
+    "noise",
 ]
 
 [tool.black]
